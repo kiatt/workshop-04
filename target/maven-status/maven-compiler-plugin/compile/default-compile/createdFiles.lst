@@ -1,2 +1,15 @@
 com\workshop\helloworldapi\controller\HelloWorldController.class
+com\workshop\helloworldapi\repository\UserRepository.class
+com\workshop\helloworldapi\dto\RegisterRequest.class
+com\workshop\helloworldapi\service\UserService.class
+com\workshop\helloworldapi\exception\GlobalExceptionHandler.class
+com\workshop\helloworldapi\dto\LoginResponse.class
+com\workshop\helloworldapi\dto\LoginRequest.class
+com\workshop\helloworldapi\config\SecurityConfig.class
 com\workshop\helloworldapi\HelloWorldApiApplication.class
+com\workshop\helloworldapi\dto\UserResponse.class
+com\workshop\helloworldapi\controller\AuthController.class
+com\workshop\helloworldapi\entity\User.class
+com\workshop\helloworldapi\util\JwtUtil.class
+com\workshop\helloworldapi\security\JwtAuthenticationFilter.class
+com\workshop\helloworldapi\config\SwaggerConfig.class
